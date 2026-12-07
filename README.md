@@ -65,6 +65,3 @@ artificial intelligence and scientific automation.
 ---
 
 *Connecting pharmaceutical sciences with artificial intelligence.*
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
